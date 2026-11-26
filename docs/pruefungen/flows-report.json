@@ -1,0 +1,71 @@
+{
+  "checks": [
+    "Skip link first in tab order",
+    "Skip link focuses main",
+    "Timer duration selects 5 minutes",
+    "Timer pauses and offers resume",
+    "Timer resumes",
+    "Timer resets",
+    "Demo task checked",
+    "Solo cart survives navigation",
+    "Team price, net and tax correct",
+    "Unchecked license shows error and focuses checkbox",
+    "Order is local and clears cart",
+    "Receipt is a browser-generated download",
+    "Receipt contains explicit no-contract and zero-payment notices",
+    "Removing license restores empty cart and focus",
+    "Invalid contact focuses first field",
+    "Invalid email has visible error and focus",
+    "Valid contact clears fields without submitting",
+    "Privacy dialog open, optional analytics off",
+    "Escape closes dialog and restores focus",
+    "Consent saved only after selection",
+    "Opt-in enables only local event counting",
+    "Withdrawal stored",
+    "Withdrawal clears events immediately",
+    "Selection can be deleted",
+    "Mobile menu expands",
+    "Mobile menu collapses",
+    "200 percent text has no page horizontal overflow"
+  ],
+  "audits": [
+    {
+      "state": "Cart validation error",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "Order confirmation",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "state": "Contact validation error",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "state": "Contact successful local validation",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "state": "Privacy dialog",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "state": "Mobile expanded navigation",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ]
+}
