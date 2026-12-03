@@ -24,14 +24,14 @@ script=AXE+'''
 })()
 '''
 results=[]
-for page in sorted((ROOT/'dist').glob('*.html')):
+for page in sorted((ROOT/'site').glob('*.html')):
     browser('open',BASE+page.name)
     browser('set','viewport','1440','1000')
     result=evaluate(script);results.append(result)
     print(f'{page.name}: {len(result["violations"])} violations, {len(result["incomplete"])} manual review rules, {result["passes"]} passes',flush=True)
     for v in result['violations']: print(json.dumps(v,ensure_ascii=False),flush=True)
 # Mobile reflow on every page; browser checks may not detect CSS clipping visually.
-for page in sorted((ROOT/'dist').glob('*.html')):
+for page in sorted((ROOT/'site').glob('*.html')):
     browser('open',BASE+page.name);browser('set','viewport','320','900')
     result=evaluate('JSON.stringify({page:location.pathname,width:innerWidth,scrollWidth:document.documentElement.scrollWidth})')
     if result['scrollWidth']>result['width']: print('REFLOW FAIL: '+json.dumps(result),flush=True)

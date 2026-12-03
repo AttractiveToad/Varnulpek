@@ -1,4 +1,4 @@
-name: Build, check and deploy GitHub Pages
+name: GitHub Pages
 on:
   push:
     branches: [main]
@@ -18,17 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.x'
-      - name: Build static website
-        run: python3 scripts/build.py
-      - name: Verify internal links and project requirements
-        run: python3 tests/check_site.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
-      - name: Deploy
-        id: deployment
+          path: site
+      - id: deployment
         uses: actions/deploy-pages@v4

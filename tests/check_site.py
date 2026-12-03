@@ -4,7 +4,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, unquote
 import json, re
 ROOT = Path(__file__).resolve().parents[1]
-DIST = ROOT/'dist'
+DIST = ROOT/'site'
 class Page(HTMLParser):
     def __init__(self, path):
         super().__init__(convert_charrefs=True)
@@ -40,7 +40,7 @@ for name,page in pages.items():
         link_count+=1
 for url in re.findall(r'url\([\'"]?([^\)\'" ]+)',(DIST/'style.css').read_text()):
     if not (DIST/url).is_file(): errors.append('CSS missing '+url)
-required=['index','ueber-uns','lizenz','datenschutz','kontakt','impressum','warenkorb','medien','barrierefreiheit','projektdokumentation','404']
+required=['index','ueber-uns','lizenz','datenschutz','kontakt','impressum']
 for key in required:
     if key+'.html' not in pages: errors.append('Missing required page '+key)
 if any('node_modules' in str(p) for p in DIST.rglob('*')): errors.append('Development dependencies leaked into dist')

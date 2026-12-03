@@ -12,7 +12,7 @@ for index, frequency in enumerate(NOTES):
         samples.append(round(value * 32767))
     if index < len(NOTES)-1:
         samples.extend([0] * round(.09 * SR))
-path = Path(__file__).resolve().parents[1] / 'assets/taktvio-klang.wav'
+path = Path(__file__).resolve().parents[1] / 'site/assets/taktvio-klang.wav'
 with wave.open(str(path), 'wb') as f:
     f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR)
     f.writeframes(struct.pack('<' + 'h'*len(samples), *samples))
