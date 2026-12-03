@@ -1,8 +1,8 @@
 # Verwendete Medien
 
-- `site/assets/zeichen.svg`: SVG-Bildmarke.
-- `site/assets/taktvio-klang.wav`: synthetisches Klangmotiv ohne fremde Samples.
-- Texte in `site/*.html`. Vollständige Hinweise: `site/index.html#medien`.
+- `zeichen.svg`: SVG-Bildmarke.
+- `taktvio-klang.wav`: synthetisches Klangmotiv ohne fremde Samples.
+- Texte in den HTML-Dateien. Vollständige Hinweise: `index.html#medien`.
 
 Für das Übungsprojekt zusammengestellte Materialien, Alois Zimmermann, 2026,
 KI-unterstützt. Soweit Schutzrechte bestehen und eingeräumt werden können:

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt | Taktvio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="sprunglink" href="#inhalt">Zum Inhalt springen</a>
+  <header>
+    <p class="name">Taktvio</p>
+    <nav aria-label="Hauptnavigation">
+      <a href="index.html">Startseite</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="lizenz.html">Lizenz</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+    </nav>
+  </header>
+  <main id="inhalt" tabindex="-1">
+    <h1>Kontakt</h1>
+    <p>Fragen zur Übung können per E-Mail gestellt werden:</p>
+    <p><a href="mailto:e12424774@student.tuwien.ac.at">e12424774@student.tuwien.ac.at</a></p>
+    <address>Alois Zimmermann<br>Projektanschrift: Karlsplatz 13<br>1040 Wien, Österreich</address>
+    <h2>Kontaktformular (Demo)</h2>
+    <p>Dieses Formular sendet keine Nachricht. Bitte nur Beispieldaten eingeben. Alle Felder sind Pflichtfelder.</p>
+    <form id="kontaktformular">
+      <fieldset id="kontaktfelder" disabled>
+        <legend>Beispielnachricht</legend>
+        <label for="name">Name</label>
+        <input id="name" type="text" autocomplete="name" maxlength="80" required>
+        <label for="email">E-Mail-Adresse</label>
+        <input id="email" type="email" autocomplete="email" maxlength="150" required>
+        <label for="nachricht">Nachricht</label>
+        <textarea id="nachricht" rows="5" maxlength="2000" required></textarea>
+        <button type="submit">Nachricht simulieren</button>
+      </fieldset>
+    </form>
+    <p id="kontakt-status" role="status"></p>
+    <noscript><p>Die Formular-Demo benötigt JavaScript. Kontakt ist über den E-Mail-Link möglich.</p></noscript>
+    <p>Weitere Angaben stehen im <a href="impressum.html">Impressum</a> und in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+  </main>
+  <footer>
+    <nav aria-label="Rechtliche Informationen"><a href="datenschutz.html">Datenschutz</a> · <a href="impressum.html">Impressum</a> · <a href="index.html#barrierefreiheit">Barrierefreiheit</a> · <a href="index.html#medien">Mediennachweise</a></nav>
+    <p>Studienprojekt 280.A69-2026W · Fiktiver Webshop · Kein echter Verkauf</p>
+  </footer>
+  <script>
+    document.getElementById('kontaktfelder').disabled = false;
+    document.getElementById('kontaktformular').onsubmit = function (event) {
+      event.preventDefault();
+      document.getElementById('kontakt-status').textContent =
+        'Nachricht simuliert. Es wurde nichts gesendet oder gespeichert.';
+      this.reset();
+    };
+  </script>
+</body>
+</html>
