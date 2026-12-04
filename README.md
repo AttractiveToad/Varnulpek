@@ -8,7 +8,7 @@ Prüfdatum: 4. Dezember 2026. KI-unterstützte Selbstprüfung der Website gegen 
 
 ### Umfang und Umgebung
 
-Vollständig geprüft wurden `index.html`, `ueber-uns.html`, `lizenz.html`, `datenschutz.html`, `kontakt.html` und `impressum.html`, einschließlich Grafik, Audio, Navigation, leerem und ungültigem Formular sowie erfolgreichen Formular- und Kaufsimulationen. Alle sechs Seiten wurden einbezogen. Verwendete Technologien: HTML, CSS, JavaScript, SVG und WAV. Externe verlinkte Websites, das GitHub-Interface und eine zukünftige Desktop-App sind nicht Gegenstand der Prüfung.
+Vollständig geprüft wurden `index.html`, `about.html`, `license.html`, `privacy.html`, `contact.html` und `legal.html`, einschließlich Grafik, Audio, Navigation, leerem und ungültigem Formular sowie erfolgreichen Formular- und Kaufsimulationen. Alle sechs Seiten wurden einbezogen. Verwendete Technologien: HTML, CSS, JavaScript, SVG und WAV. Externe verlinkte Websites, das GitHub-Interface und eine zukünftige Desktop-App sind nicht Gegenstand der Prüfung.
 
 - Chromium 152.0.0.0 unter Linux, axe-core 4.11.0 mit Regeln für WCAG 2 A/AA, WCAG 2.1 A/AA und WCAG 2.2 AA.
 - Browserdarstellungen mit 1280 x 900, 320 x 800 und 800 x 320 CSS-Pixeln; zusätzlich 200 % Schriftgröße und vergrößerte Textabstände.
@@ -93,11 +93,11 @@ Ergebnis der Selbstprüfung: 37 Kriterien erfüllt, 18 wegen nicht vorhandener I
 | Seite | axe-Verstöße | Manuelle Nachprüfung |
 | --- | --- | --- |
 | `index.html` | 0 | Keine offenen axe-Hinweise |
-| `ueber-uns.html` | 0 | Keine offenen axe-Hinweise |
-| `lizenz.html` | 0 | Keine offenen axe-Hinweise |
-| `datenschutz.html` | 0 | Keine offenen axe-Hinweise |
-| `kontakt.html` | 0 | Kontrast des leeren Nachrichtenfeldes berechnet und geprüft |
-| `impressum.html` | 0 | Keine offenen axe-Hinweise |
+| `about.html` | 0 | Keine offenen axe-Hinweise |
+| `license.html` | 0 | Keine offenen axe-Hinweise |
+| `privacy.html` | 0 | Keine offenen axe-Hinweise |
+| `contact.html` | 0 | Kontrast des leeren Nachrichtenfeldes berechnet und geprüft |
+| `legal.html` | 0 | Keine offenen axe-Hinweise |
 
 Ausgewählte tatsächlich erzeugte Orca-Ausgaben aus den Struktur- und Ablauftests:
 
@@ -113,6 +113,8 @@ Die Bestätigungen wurden über Orcas Navigation zu Live-Regionen gelesen. Vor u
 
 ### Geprüfte Dateiinhalte
 
+Die HTML-Dateinamen wurden auf Englisch umgestellt. Interne Links und Dokumentation wurden angepasst und auf vorhandene Zieldateien geprüft. Die Dateinamen und Prüfsummen unten beziehen sich auf diese Fassung.
+
 Die Mediendateien wurden ohne Inhaltsänderung nach `assets/logo.svg` und `assets/sound.wav` verschoben. Die Verweise wurden angepasst und auf vorhandene Zieldateien geprüft. Die Prüfsummen berücksichtigen die neuen Pfade.
 
 SHA-256 der veröffentlichten Website-Dateien. Damit lässt sich überprüfen, ob der Nachweis noch zum aktuellen Code gehört. Der Bericht selbst ist nicht Bestandteil der Prüfsummen.
@@ -120,14 +122,14 @@ SHA-256 der veröffentlichten Website-Dateien. Damit lässt sich überprüfen, o
 Nachträgliche Quelltextformatierung am 4.12.2026: Einrückungen und Zeilenumbrüche vereinheitlicht. Elementstruktur, Attribute, sichtbare Texte, JavaScript-Anweisungen und CSS-Regeln wurden mit der geprüften Version verglichen und blieben unverändert. Fließtexte stehen im Quellcode jeweils ohne manuelle Zeilenumbrüche. Die folgenden Prüfsummen beziehen sich auf die formatierte Fassung.
 
 ```text
-3e53cb38531c7196003c669fef393e8af58ea406c63c0835ea062bef8d250063  datenschutz.html
-9264fa30ac56c5a06000d901060ab18a7d888bd06c9004018e37aac21e2f03ab  impressum.html
-7c0f51057152006f24fe7e1d83f3a1f7010d114db3c60e46213fda2d24bd3d06  index.html
+50e4e69607f88333f90103c1082d19c4999f00e2cb0c308ccd96e9be20d6e5cd  privacy.html
+f3b595aee478f891125036f3a36f4b1f986f7567d2cd13c782ddc91f124fde02  legal.html
+ee1ded7558bd289754a8a6c63cb6f91117272eb1cf7352e194070fb28939c774  index.html
 45f7de7c0c49d9989b6557548abf071618eda8e597d82796570a9c8e0c98fcde  assets/sound.wav
-28c18141839116bcaa06f752ab87a5a461fd881ae3f03cbdef154bf45d00fae5  kontakt.html
-ae7473e8b27ad859b7d2dd2e4acc5418a8ddd55ec673add99f03cf0edbb3496d  lizenz.html
+6d9a9e0aee1c88d67371bf04196bc85b626007b3ce92770e09600732b61f8329  contact.html
+835329c1457d7895bf8edd4688501806519fc35c1e3492adfb1be63de6a323a4  license.html
 b4d0187a847e60ecc163481fdf600d3623254cb1250140e2baa8f1baa8309d4e  style.css
-c6bd42ada9a6737a7f65f2714191d6004bbf02215dab1e8a97358be895c7d0db  ueber-uns.html
+8785e954301aebacbd4896d501fb521bc32cd7a4517a9ef98272099e784bf3e6  about.html
 62de0db980d1ec9974f171c6555d9531720b4b778d59bf31ae2647d43b7528fd  assets/logo.svg
 ```
 
