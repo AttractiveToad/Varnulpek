@@ -48,7 +48,7 @@ button {
 }
 button:hover { background: #17283b; }
 button:disabled { color: #444; background: #ddd; cursor: default; }
-[role="status"] { font-weight: bold; }
+[role="status"], [role="alert"] { font-weight: bold; }
 footer { border-top: 1px solid #ccc; padding-top: 16px; font-size: 0.9rem; }
 .sprunglink { position: absolute; top: -100px; padding: 10px; background: white; }
 .sprunglink:focus { top: 8px; }
