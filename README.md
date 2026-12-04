@@ -115,15 +115,17 @@ Die Bestätigungen wurden über Orcas Navigation zu Live-Regionen gelesen. Vor u
 
 SHA-256 der veröffentlichten Website-Dateien. Damit lässt sich überprüfen, ob der Nachweis noch zum aktuellen Code gehört. Der Bericht selbst ist nicht Bestandteil der Prüfsummen.
 
+Nachträgliche Quelltextformatierung am 4.12.2026: Einrückungen und Zeilenumbrüche vereinheitlicht. Elementstruktur, Attribute, sichtbare Texte, JavaScript-Anweisungen und CSS-Regeln wurden mit der geprüften Version verglichen und blieben unverändert. Die folgenden Prüfsummen beziehen sich auf die formatierte Fassung.
+
 ```text
-34c80d164174b34fe5aefcab95f616efa94586797f02929c92589a333284f294  datenschutz.html
-73eaf420068137235e8d12570f4ca2cc2c3a8bcfae59f4d98e085645f319b80d  impressum.html
-b80a88c4cb14f38ce2f142a55f92bda4b5e513665c8954ef43f5bf44367f7948  index.html
+b6f1bd99a4d509ad8a7d6b99c2c0c1d51ca685a525de8082e92096893671ef87  datenschutz.html
+5233b4a500a020669be4c59714ade911cd70bc067d55a3ffa87ece9902f6bec6  impressum.html
+a337d776b64379eedc9c7fdfe93ad774ff9b476f111fb96ec2206ed4cf4eb9c3  index.html
 45f7de7c0c49d9989b6557548abf071618eda8e597d82796570a9c8e0c98fcde  klangmarke.wav
-539e60f38264c8a4796d5b5fc21297f263416b0fbb478addb9023dd67303a03a  kontakt.html
-aacc4d6debc238ff687fd7edb5775bba0c4b9837d680e8d4eb13279978cb6ae5  lizenz.html
-61cdac60a53c001589f591136b582ffaca931f300f92e6b0c811f2e382d3d831  style.css
-6877364ef0f4404e2706fc20a9033da82d1dd890e20994382517295c4d81dc77  ueber-uns.html
+a1e9e232d59c87441a079c0a593725cb88946cbe43997945ae167b182c20df11  kontakt.html
+3b54c482ca7c795f85a77849fab2285688a117b95c4dd167dbec6e812e29a15f  lizenz.html
+b4d0187a847e60ecc163481fdf600d3623254cb1250140e2baa8f1baa8309d4e  style.css
+e4442304d29eda30e7850868bf0980501d4326590d45f339e499a16696d8ce3f  ueber-uns.html
 62de0db980d1ec9974f171c6555d9531720b4b778d59bf31ae2647d43b7528fd  zeichen.svg
 ```
 
