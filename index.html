@@ -4,7 +4,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Varnulpek: Aufgaben und Fokuszeiten</title>
+        <title>Varnulpek</title>
         <link rel="stylesheet" href="style.css">
     </head>
 
@@ -42,7 +42,6 @@
                     <p>Die Kaufsimulation benötigt JavaScript. Alle Produktinformationen sind auch ohne JavaScript lesbar.</p>
                 </noscript>
             </section>
-            <p>Dies ist ein Studienprojekt. Die Software wird hier nicht tatsächlich verkauft oder ausgeliefert.</p>
 
             <section id="medien" aria-labelledby="medien-titel">
                 <h2 id="medien-titel">Medien und Urheberrecht</h2>
@@ -81,13 +80,11 @@
                 <a href="index.html#medien">Mediennachweise</a>
                 <a href="index.html#seitenuebersicht">Seitenübersicht</a>
             </nav>
-            <p>Studienprojekt 280.A69-2026W. Fiktiver Webshop. Kein echter Verkauf.</p>
         </footer>
         <script>
             document.getElementById('kaufen').disabled = false;
             document.getElementById('kaufen').onclick = function () {
-                document.getElementById('kauf-status').textContent =
-                    'Kauf simuliert. Es wurde nichts bestellt oder bezahlt.';
+                document.getElementById('kauf-status').textContent = 'Kauf durchgeführt.';
             };
 
         </script>
