@@ -21,29 +21,28 @@
         </header>
         <main id="inhalt" tabindex="-1">
             <h1>Kontakt</h1>
-            <p>Fragen zur Übung können per E-Mail gestellt werden:</p>
             <p><a href="mailto:e12424774@student.tuwien.ac.at">e12424774@student.tuwien.ac.at</a> </p>
             <address>Alois Zimmermann<br>Karlsplatz 13<br>1040 Wien, Österreich</address>
-            <h2>Kontaktformular (Demo)</h2>
-            <p>Dieses Formular sendet keine Nachricht. Bitte nur Beispieldaten eingeben. Alle Felder sind Pflichtfelder.</p>
+            <h2>Kontaktformular</h2>
+            <p>Alle Felder sind Pflichtfelder.</p>
             <p id="kontakt-fehler" role="alert"></p>
             <form id="kontaktformular">
                 <fieldset id="kontaktfelder" disabled>
-                    <legend>Beispielnachricht</legend>
+                    <legend>Nachricht</legend>
                     <label for="name">Name</label>
                     <input id="name" type="text" autocomplete="name" maxlength="80" required>
                     <label for="email">E-Mail-Adresse</label>
                     <input id="email" type="email" autocomplete="email" maxlength="150" required>
                     <label for="nachricht">Nachricht</label>
                     <textarea id="nachricht" rows="5" maxlength="2000" required></textarea>
-                    <button type="submit">Nachricht simulieren</button>
+                    <button type="submit">Absenden</button>
                 </fieldset>
             </form>
             <p id="kontakt-status" role="status"></p>
             <noscript>
-                <p>Die Formular-Demo benötigt JavaScript. Kontakt ist über den E-Mail-Link möglich. </p>
+                <p>Ohne JavaScript bitte den E-Mail-Link nutzen.</p>
             </noscript>
-            <p>Weitere Angaben stehen im <a href="legal.html">Impressum</a> und in der <a href="privacy.html">Datenschutzerklärung</a>.</p>
+            <p><a href="privacy.html">Datenschutzhinweise</a></p>
         </main>
         <footer>
             <nav aria-label="Rechtliche Informationen">
@@ -70,12 +69,12 @@
                 var ungueltig = this.querySelector('input:invalid, textarea:invalid');
                 if (ungueltig) {
                     if (ungueltig.id === 'name') {
-                        fehler.textContent = 'Bitte gib deinen Namen ein.';
+                        fehler.textContent = 'Bitte Namen eingeben.';
                     } else if (ungueltig.id === 'email') {
                         fehler.textContent =
-                            'Bitte gib eine gültige E-Mail-Adresse ein, zum Beispiel name@example.org.';
+                            'Bitte eine E-Mail-Adresse wie name@example.org eingeben.';
                     } else {
-                        fehler.textContent = 'Bitte gib eine Nachricht ein.';
+                        fehler.textContent = 'Bitte Nachricht eingeben.';
                     }
                     ungueltig.setAttribute('aria-invalid', 'true');
                     ungueltig.setAttribute('aria-describedby', 'kontakt-fehler');
@@ -83,7 +82,7 @@
                     return;
                 }
                 document.getElementById('kontakt-status').textContent =
-                    'Nachricht simuliert. Es wurde nichts gesendet oder gespeichert.';
+                    'Keine Nachricht versendet.';
                 this.reset();
             };
 
