@@ -113,6 +113,8 @@ Die Bestätigungen wurden über Orcas Navigation zu Live-Regionen gelesen. Vor u
 
 ### Geprüfte Dateiinhalte
 
+Die Mediendateien wurden ohne Inhaltsänderung nach `assets/logo.svg` und `assets/sound.wav` verschoben. Die Verweise wurden angepasst und auf vorhandene Zieldateien geprüft. Die Prüfsummen berücksichtigen die neuen Pfade.
+
 SHA-256 der veröffentlichten Website-Dateien. Damit lässt sich überprüfen, ob der Nachweis noch zum aktuellen Code gehört. Der Bericht selbst ist nicht Bestandteil der Prüfsummen.
 
 Nachträgliche Quelltextformatierung am 4.12.2026: Einrückungen und Zeilenumbrüche vereinheitlicht. Elementstruktur, Attribute, sichtbare Texte, JavaScript-Anweisungen und CSS-Regeln wurden mit der geprüften Version verglichen und blieben unverändert. Fließtexte stehen im Quellcode jeweils ohne manuelle Zeilenumbrüche. Die folgenden Prüfsummen beziehen sich auf die formatierte Fassung.
@@ -120,13 +122,13 @@ Nachträgliche Quelltextformatierung am 4.12.2026: Einrückungen und Zeilenumbr�
 ```text
 3e53cb38531c7196003c669fef393e8af58ea406c63c0835ea062bef8d250063  datenschutz.html
 9264fa30ac56c5a06000d901060ab18a7d888bd06c9004018e37aac21e2f03ab  impressum.html
-5036f760514aaed3ecbdeca5f51c8d22571e9605e0699a40bcbd99a031f87181  index.html
-45f7de7c0c49d9989b6557548abf071618eda8e597d82796570a9c8e0c98fcde  klangmarke.wav
+7c0f51057152006f24fe7e1d83f3a1f7010d114db3c60e46213fda2d24bd3d06  index.html
+45f7de7c0c49d9989b6557548abf071618eda8e597d82796570a9c8e0c98fcde  assets/sound.wav
 28c18141839116bcaa06f752ab87a5a461fd881ae3f03cbdef154bf45d00fae5  kontakt.html
 ae7473e8b27ad859b7d2dd2e4acc5418a8ddd55ec673add99f03cf0edbb3496d  lizenz.html
 b4d0187a847e60ecc163481fdf600d3623254cb1250140e2baa8f1baa8309d4e  style.css
-f744271466067d861bfb707731d4d9fcb0264cfb33bc71517e29e0da52eae154  ueber-uns.html
-62de0db980d1ec9974f171c6555d9531720b4b778d59bf31ae2647d43b7528fd  zeichen.svg
+c6bd42ada9a6737a7f65f2714191d6004bbf02215dab1e8a97358be895c7d0db  ueber-uns.html
+62de0db980d1ec9974f171c6555d9531720b4b778d59bf31ae2647d43b7528fd  assets/logo.svg
 ```
 
 ### Wiederholung der wesentlichen Prüfungen
