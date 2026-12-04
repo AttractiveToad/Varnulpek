@@ -23,8 +23,3 @@ unregistrierter Rechte oder unvollständiger Registerdaten. Kein Nachweis der
 Eintragungsfähigkeit, besonders beim kurzen Klangmotiv. Die drei Zeichen
 sind unregistrierte Unterrichtsentwürfe. Für einen echten Marktstart wären
 weitergehende Recherchen und eine fachliche Prüfung erforderlich.
-
-Der Register-Screenshot ist eine Dokumentation des Rechercheergebnisses,
-kein Shop-Medium und kein Bestandteil der Website-Auslieferung. Darin
-sichtbare Drittzeichen und Oberflächengestaltung werden nicht als eigene
-Werke beansprucht und nicht unter CC BY oder MIT weiterlizenziert.
